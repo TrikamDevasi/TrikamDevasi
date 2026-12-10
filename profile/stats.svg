@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-labelledby="title desc">
+  <title id="title">GITHUB STATISTICS</title>
+  <desc id="desc">Your live stats card will appear after the first workflow run.</desc>
+  <rect x="1" y="1" width="758" height="218" rx="18" fill="#0D1117" stroke="#263746" stroke-width="2"/>
+  <circle cx="34" cy="38" r="6" fill="#00D9FF"/>
+  <text x="58" y="45" fill="#00D9FF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">GITHUB STATISTICS</text>
+  <text x="380.0" y="108.0" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">Your live stats card will appear after the first workflow run.</text>
+  <text x="380.0" y="144.0" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, Arial, sans-serif" font-size="14">Open GitHub → Actions → Update GitHub profile cards → Run workflow</text>
+</svg>
