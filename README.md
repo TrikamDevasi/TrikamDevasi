@@ -19,7 +19,7 @@
       <p><strong>Ahmedabad, Gujarat, India</strong> · <strong>B.Tech CSE, 2025–2029</strong></p>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="./assets/trikam-profile.jpg" width="285" alt="Trikam Devasi seated in a red velvet chair, wearing a navy polo shirt and light trousers" />
+      <img src="https://raw.githubusercontent.com/TrikamDevasi/TrikamDevasi/main/assets/trikam-profile.jpg" width="285" alt="Trikam Devasi seated in a red velvet chair, wearing a navy polo shirt and light trousers" />
     </td>
   </tr>
 </table>
@@ -193,11 +193,13 @@ More about my projects, hackathons, and certificates: **[Portfolio](https://trik
 ## 06 · GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TrikamDevasi&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Trikam's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TrikamDevasi&layout=compact&hide_border=true&langs_count=8&theme=transparent" alt="Most used languages across public repositories" />
-  <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=TrikamDevasi&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics for Trikam Devasi" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Top programming languages across public repositories" />
+  <br/><br/>
+  <img width="80%" src="./profile/streak.svg" alt="GitHub contribution streak for Trikam Devasi" />
 </div>
+
+<sub>These cards are generated inside this repository by GitHub Actions and refreshed daily. After uploading the package, run **Actions → Update GitHub profile cards → Run workflow** once to generate your first live cards.</sub>
 
 ---
 
